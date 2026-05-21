@@ -1,0 +1,5 @@
+Name: Emmanuel Wognim
+School: Hampden-Sydney College
+Year: '2027
+Major: Computer Science 
+Hometown: Kumasi, Ghana
